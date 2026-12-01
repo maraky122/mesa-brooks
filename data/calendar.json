@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "atualizado_utc": "2026-11-30 20:13",
+ "atualizado_utc": "2026-12-01 03:11",
  "fonte": "ForexFactory (faireconomy.media)",
  "eventos": [
   {
@@ -117,7 +117,7 @@
    "impacto": "ALTO",
    "utc": "2026-12-04 13:30",
    "brt": "2026-12-04 10:30",
-   "previsao": "92K",
+   "previsao": "94K",
    "anterior": "165K"
   },
   {
@@ -135,7 +135,7 @@
    "impacto": "MÉDIO",
    "utc": "2026-12-04 15:00",
    "brt": "2026-12-04 12:00",
-   "previsao": "53.1",
+   "previsao": "53.4",
    "anterior": "51.0"
   },
   {
