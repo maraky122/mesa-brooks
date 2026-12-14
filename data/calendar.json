@@ -1,133 +1,232 @@
 {
  "status": "ok",
- "atualizado_utc": "2026-12-13 04:57",
+ "atualizado_utc": "2026-12-14 04:01",
  "fonte": "ForexFactory (faireconomy.media)",
  "eventos": [
   {
-   "evento": "BOE Gov Bailey Speaks",
+   "evento": "Unemployment Rate",
+   "moeda": "GBP",
+   "impacto": "ALTO",
+   "utc": "2026-12-15 07:00",
+   "brt": "2026-12-15 04:00",
+   "previsao": "4.6%",
+   "anterior": "4.6%"
+  },
+  {
+   "evento": "Average Earnings Index 3m/y",
    "moeda": "GBP",
    "impacto": "MÉDIO",
-   "utc": "2026-12-07 09:15",
-   "brt": "2026-12-07 06:15",
-   "previsao": "",
-   "anterior": ""
+   "utc": "2026-12-15 07:00",
+   "brt": "2026-12-15 04:00",
+   "previsao": "3.4%",
+   "anterior": "3.6%"
   },
   {
-   "evento": "ECB President-Designate Hernandez de Cos Speaks",
-   "moeda": "EUR",
-   "impacto": "ALTO",
-   "utc": "2026-12-07 13:30",
-   "brt": "2026-12-07 10:30",
-   "previsao": "",
-   "anterior": ""
-  },
-  {
-   "evento": "Treasury Sec Bessent Speaks",
-   "moeda": "USD",
-   "impacto": "MÉDIO",
-   "utc": "2026-12-08 14:30",
-   "brt": "2026-12-08 11:30",
-   "previsao": "",
-   "anterior": ""
-  },
-  {
-   "evento": "ECB President Lagarde Speaks",
-   "moeda": "EUR",
-   "impacto": "MÉDIO",
-   "utc": "2026-12-09 09:10",
-   "brt": "2026-12-09 06:10",
-   "previsao": "",
-   "anterior": ""
-  },
-  {
-   "evento": "Federal Funds Rate",
+   "evento": "Core PPI m/m",
    "moeda": "USD",
    "impacto": "ALTO",
-   "utc": "2026-12-09 19:00",
-   "brt": "2026-12-09 16:00",
-   "previsao": "4.25%",
-   "anterior": "4.00%"
-  },
-  {
-   "evento": "FOMC Economic Projections",
-   "moeda": "USD",
-   "impacto": "ALTO",
-   "utc": "2026-12-09 19:00",
-   "brt": "2026-12-09 16:00",
-   "previsao": "",
-   "anterior": ""
-  },
-  {
-   "evento": "FOMC Statement",
-   "moeda": "USD",
-   "impacto": "ALTO",
-   "utc": "2026-12-09 19:00",
-   "brt": "2026-12-09 16:00",
-   "previsao": "",
-   "anterior": ""
-  },
-  {
-   "evento": "FOMC Press Conference",
-   "moeda": "USD",
-   "impacto": "ALTO",
-   "utc": "2026-12-09 19:30",
-   "brt": "2026-12-09 16:30",
-   "previsao": "",
-   "anterior": ""
-  },
-  {
-   "evento": "Core CPI m/m",
-   "moeda": "USD",
-   "impacto": "ALTO",
-   "utc": "2026-12-10 13:30",
-   "brt": "2026-12-10 10:30",
+   "utc": "2026-12-15 13:30",
+   "brt": "2026-12-15 10:30",
    "previsao": "0.2%",
    "anterior": "0.3%"
   },
   {
-   "evento": "Core CPI y/y",
+   "evento": "PPI m/m",
    "moeda": "USD",
    "impacto": "ALTO",
-   "utc": "2026-12-10 13:30",
-   "brt": "2026-12-10 10:30",
-   "previsao": "2.9%",
-   "anterior": "2.6%"
-  },
-  {
-   "evento": "CPI m/m",
-   "moeda": "USD",
-   "impacto": "ALTO",
-   "utc": "2026-12-10 13:30",
-   "brt": "2026-12-10 10:30",
-   "previsao": "-0.1%",
-   "anterior": "0.4%"
+   "utc": "2026-12-15 13:30",
+   "brt": "2026-12-15 10:30",
+   "previsao": "-0.2%",
+   "anterior": "0.3%"
   },
   {
    "evento": "CPI y/y",
-   "moeda": "USD",
-   "impacto": "ALTO",
-   "utc": "2026-12-10 13:30",
-   "brt": "2026-12-10 10:30",
-   "previsao": "3.7%",
-   "anterior": "3.7%"
-  },
-  {
-   "evento": "GDP m/m",
    "moeda": "GBP",
    "impacto": "ALTO",
-   "utc": "2026-12-11 07:00",
-   "brt": "2026-12-11 04:00",
-   "previsao": "0.1%",
+   "utc": "2026-12-16 07:00",
+   "brt": "2026-12-16 04:00",
+   "previsao": "3.7%",
+   "anterior": "3.6%"
+  },
+  {
+   "evento": "French Flash Manufacturing PMI",
+   "moeda": "EUR",
+   "impacto": "MÉDIO",
+   "utc": "2026-12-16 08:15",
+   "brt": "2026-12-16 05:15",
+   "previsao": "48.0",
+   "anterior": "47.9"
+  },
+  {
+   "evento": "French Flash Services PMI",
+   "moeda": "EUR",
+   "impacto": "MÉDIO",
+   "utc": "2026-12-16 08:15",
+   "brt": "2026-12-16 05:15",
+   "previsao": "48.1",
+   "anterior": "46.6"
+  },
+  {
+   "evento": "German Flash Manufacturing PMI",
+   "moeda": "EUR",
+   "impacto": "MÉDIO",
+   "utc": "2026-12-16 08:30",
+   "brt": "2026-12-16 05:30",
+   "previsao": "54.8",
+   "anterior": "55.0"
+  },
+  {
+   "evento": "German Flash Services PMI",
+   "moeda": "EUR",
+   "impacto": "MÉDIO",
+   "utc": "2026-12-16 08:30",
+   "brt": "2026-12-16 05:30",
+   "previsao": "54.7",
+   "anterior": "54.0"
+  },
+  {
+   "evento": "Flash Manufacturing PMI",
+   "moeda": "GBP",
+   "impacto": "MÉDIO",
+   "utc": "2026-12-16 09:30",
+   "brt": "2026-12-16 06:30",
+   "previsao": "52.9",
+   "anterior": "52.7"
+  },
+  {
+   "evento": "Flash Services PMI",
+   "moeda": "GBP",
+   "impacto": "MÉDIO",
+   "utc": "2026-12-16 09:30",
+   "brt": "2026-12-16 06:30",
+   "previsao": "53.0",
+   "anterior": "52.0"
+  },
+  {
+   "evento": "Core Retail Sales m/m",
+   "moeda": "USD",
+   "impacto": "ALTO",
+   "utc": "2026-12-16 13:30",
+   "brt": "2026-12-16 10:30",
+   "previsao": "-0.1%",
+   "anterior": "0.6%"
+  },
+  {
+   "evento": "Retail Sales m/m",
+   "moeda": "USD",
+   "impacto": "ALTO",
+   "utc": "2026-12-16 13:30",
+   "brt": "2026-12-16 10:30",
+   "previsao": "0.0%",
    "anterior": "0.2%"
   },
   {
-   "evento": "FOMC Member Waller Speaks",
-   "moeda": "USD",
+   "evento": "EU Economic Summit",
+   "moeda": "EUR",
    "impacto": "MÉDIO",
-   "utc": "2026-12-11 19:00",
-   "brt": "2026-12-11 16:00",
+   "utc": "2026-12-17 11:15",
+   "brt": "2026-12-17 08:15",
    "previsao": "",
    "anterior": ""
+  },
+  {
+   "evento": "Monetary Policy Summary",
+   "moeda": "GBP",
+   "impacto": "ALTO",
+   "utc": "2026-12-17 12:00",
+   "brt": "2026-12-17 09:00",
+   "previsao": "",
+   "anterior": ""
+  },
+  {
+   "evento": "MPC Official Bank Rate Votes",
+   "moeda": "GBP",
+   "impacto": "ALTO",
+   "utc": "2026-12-17 12:00",
+   "brt": "2026-12-17 09:00",
+   "previsao": "6-0-3",
+   "anterior": "9-0-0"
+  },
+  {
+   "evento": "Official Bank Rate",
+   "moeda": "GBP",
+   "impacto": "ALTO",
+   "utc": "2026-12-17 12:00",
+   "brt": "2026-12-17 09:00",
+   "previsao": "4.25%",
+   "anterior": "4.00%"
+  },
+  {
+   "evento": "Main Refinancing Rate",
+   "moeda": "EUR",
+   "impacto": "ALTO",
+   "utc": "2026-12-17 13:15",
+   "brt": "2026-12-17 10:15",
+   "previsao": "2.90%",
+   "anterior": "2.65%"
+  },
+  {
+   "evento": "Monetary Policy Statement",
+   "moeda": "EUR",
+   "impacto": "ALTO",
+   "utc": "2026-12-17 13:15",
+   "brt": "2026-12-17 10:15",
+   "previsao": "",
+   "anterior": ""
+  },
+  {
+   "evento": "Philly Fed Manufacturing Index",
+   "moeda": "USD",
+   "impacto": "MÉDIO",
+   "utc": "2026-12-17 13:30",
+   "brt": "2026-12-17 10:30",
+   "previsao": "11.8",
+   "anterior": "6.3"
+  },
+  {
+   "evento": "ECB Press Conference",
+   "moeda": "EUR",
+   "impacto": "ALTO",
+   "utc": "2026-12-17 13:45",
+   "brt": "2026-12-17 10:45",
+   "previsao": "",
+   "anterior": ""
+  },
+  {
+   "evento": "Retail Sales m/m",
+   "moeda": "GBP",
+   "impacto": "MÉDIO",
+   "utc": "2026-12-18 07:00",
+   "brt": "2026-12-18 04:00",
+   "previsao": "-0.2%",
+   "anterior": "0.7%"
+  },
+  {
+   "evento": "EU Economic Summit",
+   "moeda": "EUR",
+   "impacto": "MÉDIO",
+   "utc": "2026-12-18 11:15",
+   "brt": "2026-12-18 08:15",
+   "previsao": "",
+   "anterior": ""
+  },
+  {
+   "evento": "Revised UoM Consumer Sentiment",
+   "moeda": "USD",
+   "impacto": "MÉDIO",
+   "utc": "2026-12-18 15:00",
+   "brt": "2026-12-18 12:00",
+   "previsao": "55.8",
+   "anterior": "55.7"
+  },
+  {
+   "evento": "Revised UoM Inflation Expectations",
+   "moeda": "USD",
+   "impacto": "MÉDIO",
+   "utc": "2026-12-18 15:00",
+   "brt": "2026-12-18 12:00",
+   "previsao": "",
+   "anterior": "3.5%"
   }
  ]
 }
