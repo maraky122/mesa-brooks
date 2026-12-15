@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "atualizado_utc": "2026-12-14 04:41",
+ "atualizado_utc": "2026-12-15 03:35",
  "fonte": "ForexFactory (faireconomy.media)",
  "eventos": [
   {
@@ -36,7 +36,7 @@
    "impacto": "ALTO",
    "utc": "2026-12-15 13:30",
    "brt": "2026-12-15 10:30",
-   "previsao": "-0.2%",
+   "previsao": "-0.1%",
    "anterior": "0.3%"
   },
   {
@@ -54,7 +54,7 @@
    "impacto": "MÉDIO",
    "utc": "2026-12-16 08:15",
    "brt": "2026-12-16 05:15",
-   "previsao": "48.0",
+   "previsao": "47.9",
    "anterior": "47.9"
   },
   {
@@ -81,7 +81,7 @@
    "impacto": "MÉDIO",
    "utc": "2026-12-16 08:30",
    "brt": "2026-12-16 05:30",
-   "previsao": "54.7",
+   "previsao": "54.6",
    "anterior": "54.0"
   },
   {
@@ -144,7 +144,7 @@
    "impacto": "ALTO",
    "utc": "2026-12-17 12:00",
    "brt": "2026-12-17 09:00",
-   "previsao": "6-0-3",
+   "previsao": "5-0-4",
    "anterior": "9-0-0"
   },
   {
@@ -180,7 +180,7 @@
    "impacto": "MÉDIO",
    "utc": "2026-12-17 13:30",
    "brt": "2026-12-17 10:30",
-   "previsao": "11.8",
+   "previsao": "12.3",
    "anterior": "6.3"
   },
   {
@@ -198,7 +198,7 @@
    "impacto": "MÉDIO",
    "utc": "2026-12-18 07:00",
    "brt": "2026-12-18 04:00",
-   "previsao": "-0.2%",
+   "previsao": "-0.3%",
    "anterior": "0.7%"
   },
   {
